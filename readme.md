@@ -112,3 +112,6 @@ calculator/
 ├── style.css
 ├── script.js
 └── README.md
+## 🎓 Internship Context
+
+This project was completed as **Task 02** during my internship at **SkillCraft Technology**. The objective was to practice complex DOM manipulation and input parsing.
